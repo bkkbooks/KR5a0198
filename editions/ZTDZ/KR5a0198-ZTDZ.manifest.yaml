@@ -1,0 +1,40 @@
+canonical_identifier: bkk:krp/KR5a0198/ZTDZ/v1
+canonical_location: https://kanripo.org/bkk/KR5a0198/ZTDZ/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 玉皇十七慈光燈儀
+  date: '2015-08-28 23:40:48.939643'
+  source:
+    repository: kanripo
+    path: KR5a0198
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+  edition:
+    short: ZTDZ
+    label: 【正統道藏・三家本】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5a0198_000-ZTDZ.yaml, hash: 'sha256:15634486d8d46a1f697862794079fcc72dc85be0d360119cc634d063fc6a3a66'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5a0198_000-ZTDZ.markers.yaml, hash: 'sha256:699ff5509302c9800429232795f4684529617941ff24ad22e2fdb9f8fb56b844'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5a0198_SJB_000-030555c
+    span:
+    - body
+    - 0
+    - 5828
+  label: juan 000
+  type: section
+  level: 1
+hash: sha256:9894f80da57371fc99cd18b6bcc7fde5a09ebe6cb3f20e4269a3b8263c59efcf
