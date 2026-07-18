@@ -25,7 +25,7 @@ assets:
   parts:
   - {seq: 0, filename: KR5a0198_000-YP-C.yaml, hash: 'sha256:26a8c96f1c46fa7e12d7bc0a36828d0b4ac67a2da25cd459d63ebe7c4cc18040'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR5a0198_000-YP-C.markers.yaml, hash: 'sha256:ffa20d4041622d38e3b1611921d812d0890b0311701d6f7b32a868b6c634cf11'}
+  - {seq: 0, role: markers, filename: assets/KR5a0198_000-YP-C.markers.yaml, hash: 'sha256:1c5bb184683aa75d40a4d8650a2a09b0f1dc53fffb677ac741b04e33498aafe3'}
 table_of_contents:
 - ref:
     seq: 0
@@ -37,4 +37,4 @@ table_of_contents:
   label: juan 000
   type: section
   level: 1
-hash: sha256:5e71ead3aae43856fbba895695984174760b835f134c2f4591db9426ba57a4ea
+hash: sha256:fe3d1cf48632b619dd7983f9205f28906f188ef1d38b7727780ef209ad143112
